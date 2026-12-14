@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Operator Connect vs Direct Routing vs Calling Plans | UCPS Technologies</title>
+<meta name="description" content="The three ways to add PSTN calling to Microsoft Teams, compared: Calling Plans, Operator Connect and Direct Routing. What each one is, and when to use it.">
+<link rel="canonical" href="https://ucpstechnologies.com/blog/teams-operator-connect-vs-direct-routing-vs-calling-plans.html">
+<meta name="theme-color" content="#030806">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Operator Connect vs Direct Routing vs Calling Plans">
+<meta property="og:description" content="The three ways to add PSTN calling to Microsoft Teams, and how to choose between them.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23030806'/%3E%3Ctext x='50%25' y='58%25' font-family='monospace' font-size='30' fill='%2300ff66' text-anchor='middle' dominant-baseline='middle'%3E%3E_%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<canvas id="rain" aria-hidden="true"></canvas>
+
+<nav class="nav" aria-label="Main">
+  <div class="in">
+    <a class="brand" href="/">UCPS<span>_technologies</span></a>
+    <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="links">menu</button>
+    <div class="links" id="links">
+      <a href="/#services">services</a>
+      <a href="/#ai">ai</a>
+      <a href="/#approach">approach</a>
+      <a href="/#product">product</a>
+      <a href="/blog/" class="on">blog</a>
+      <a href="/#contact" class="btn solid">talk to us</a>
+    </div>
+  </div>
+</nav>
+
+<main id="main">
+<article class="article">
+  <a class="back" href="/blog/">&lt; all articles</a>
+  <h1 style="margin-top:24px">Operator Connect vs Direct Routing vs Calling Plans</h1>
+  <div class="meta">DEC 2026 · MICROSOFT TEAMS · BY UCPS TECHNOLOGIES</div>
+
+  <p>Microsoft Teams Phone can make and receive normal phone calls, but it needs a link to the public telephone network (PSTN). Microsoft gives you three ways to do this: <strong>Calling Plans</strong>, <strong>Operator Connect</strong> and <strong>Direct Routing</strong>. The right choice depends on where you are, which carrier you want and how much control you need.</p>
+
+  <h2>1. Calling Plans</h2>
+  <p>Microsoft is your phone carrier. You buy a Calling Plan licence, get numbers from Microsoft and manage them in the Teams admin center.</p>
+  <ul>
+    <li><strong>Good for:</strong> smaller organisations that want the simplest setup with no hardware.</li>
+    <li><strong>Watch out for:</strong> only available in some countries, with less choice on pricing and number options.</li>
+  </ul>
+
+  <h2>2. Operator Connect</h2>
+  <p>You pick a carrier from Microsoft's list of certified operators. The operator connects its network to Teams and runs the SBC infrastructure. You assign numbers in the Teams admin center.</p>
+  <ul>
+    <li><strong>Good for:</strong> organisations that want their own carrier and rates without running SBCs.</li>
+    <li><strong>Watch out for:</strong> your carrier has to be an Operator Connect partner in your country.</li>
+  </ul>
+
+  <h2>3. Direct Routing</h2>
+  <p>You connect your own certified Session Border Controller (SBC), for example from AudioCodes or Oracle, to Teams over SIP. Behind the SBC you can use any carrier, an existing SIP trunk or even an on-premises PBX.</p>
+  <ul>
+    <li><strong>Good for:</strong> complex setups, such as keeping an existing carrier or PBX, analog devices, special routing, or local rules like those in India.</li>
+    <li><strong>Watch out for:</strong> someone has to design, deploy and manage the SBCs, either your team or a partner.</li>
+  </ul>
+
+  <h2>Side-by-side</h2>
+  <table>
+    <thead><tr><th></th><th>Calling Plans</th><th>Operator Connect</th><th>Direct Routing</th></tr></thead>
+    <tbody>
+      <tr><td>Carrier</td><td>Microsoft</td><td>Certified operator</td><td>Any carrier</td></tr>
+      <tr><td>SBC to manage</td><td>None</td><td>None (operator runs it)</td><td>Yes, your own</td></tr>
+      <tr><td>Setup effort</td><td>Low</td><td>Low to medium</td><td>Medium to high</td></tr>
+      <tr><td>Flexibility</td><td>Low</td><td>Medium</td><td>High</td></tr>
+      <tr><td>Keep legacy PBX / devices</td><td>No</td><td>Limited</td><td>Yes</td></tr>
+    </tbody>
+  </table>
+
+  <h2>You can mix them</h2>
+  <p>These options can run side by side in one Teams tenant. A common pattern is Operator Connect or Calling Plans for most users, with Direct Routing for sites that have special needs such as a legacy PBX, a contact center or country-specific rules.</p>
+
+  <blockquote>Rule of thumb: pick the simplest option that meets your needs. Use Direct Routing when you need control or have to connect to something you already run.</blockquote>
+
+  <div class="cta-box">
+    <h3>Planning a Teams Phone rollout?</h3>
+    <p>We design and deploy Teams Phone using all three options, including SBC setup for Direct Routing with AudioCodes and Oracle.</p>
+    <a class="btn solid" href="/#contact">&gt; talk to us</a>
+  </div>
+</article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="copy"><span>© <span class="yr"></span> UCPS Technologies</span><span><a href="/" style="color:inherit">ucpstechnologies.com</a></span></div>
+  </div>
+</footer>
+<script src="/assets/main.js"></script>
+</body>
+</html>

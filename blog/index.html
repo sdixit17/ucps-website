@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blog | UCPS Technologies</title>
+<meta name="description" content="Articles on voice platforms, SBCs, Microsoft Teams Phone, CCaaS and AI for telephony from UCPS Technologies.">
+<link rel="canonical" href="https://ucpstechnologies.com/blog/">
+<meta name="theme-color" content="#030806">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23030806'/%3E%3Ctext x='50%25' y='58%25' font-family='monospace' font-size='30' fill='%2300ff66' text-anchor='middle' dominant-baseline='middle'%3E%3E_%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<canvas id="rain" aria-hidden="true"></canvas>
+
+<nav class="nav" aria-label="Main">
+  <div class="in">
+    <a class="brand" href="/">UCPS<span>_technologies</span></a>
+    <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="links">menu</button>
+    <div class="links" id="links">
+      <a href="/#services">services</a>
+      <a href="/#ai">ai</a>
+      <a href="/#approach">approach</a>
+      <a href="/#product">product</a>
+      <a href="/blog/" class="on">blog</a>
+      <a href="/#contact" class="btn solid">talk to us</a>
+    </div>
+  </div>
+</nav>
+
+<main id="main">
+  <section class="page-head">
+    <div class="wrap">
+      <span class="eyebrow">Blog</span>
+      <h1 style="margin-top:12px">Notes from the field</h1>
+      <p class="lede" style="margin-top:14px">Practical articles on voice platforms, SBCs, Microsoft Teams Phone, contact centers and AI for telephony.</p>
+    </div>
+  </section>
+
+  <section style="padding-top:10px">
+    <div class="wrap">
+      <!--
+        HOW TO ADD A NEW ARTICLE
+        1. Copy blog/teams-operator-connect-vs-direct-routing-vs-calling-plans.html
+           and rename it, e.g. blog/my-new-article.html
+        2. Change the title, description, date and text inside it.
+        3. Copy one <a class="card post"> block below, put it FIRST, and update the link and text.
+        4. Do the same on the home page (index.html, "Blog" section), keeping only the latest 3 there.
+        5. Deploy to Netlify as usual.
+      -->
+      <div class="cards c3">
+        <a class="card post" href="/blog/teams-operator-connect-vs-direct-routing-vs-calling-plans.html">
+          <span class="meta">DEC 2026 · MICROSOFT TEAMS · 6 MIN READ</span>
+          <h3>Operator Connect vs Direct Routing vs Calling Plans</h3>
+          <p>The three ways to add PSTN calling to Microsoft Teams, and how to choose between them.</p>
+          <span class="more">&gt; read article</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="copy"><span>© <span class="yr"></span> UCPS Technologies</span><span><a href="/" style="color:inherit">ucpstechnologies.com</a></span></div>
+  </div>
+</footer>
+<script src="/assets/main.js"></script>
+</body>
+</html>
