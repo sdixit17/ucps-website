@@ -208,3 +208,14 @@ footer { position: relative; z-index: 1; border-top: 1px solid var(--line); padd
   .reveal { opacity: 1; transform: none; transition: none; }
   html { scroll-behavior: auto; }
 }
+
+/* services: full-width fifth card */
+.card.wide { grid-column: 1 / -1; }
+.card.wide ul { columns: 2; column-gap: 32px; }
+@media (max-width: 760px) { .card.wide ul { columns: 1; } }
+
+/* network API sample console */
+.code { font-family: var(--mono); color: var(--text); white-space: pre-wrap; word-break: break-word; font-size: .88rem; line-height: 1.55; }
+.code .m { color: var(--cyan); }
+.code .ok { color: var(--fg); }
+.console .note { color: var(--fg); margin-top: 10px; font-size: .85rem; }
