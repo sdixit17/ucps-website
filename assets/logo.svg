@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 252 64" role="img" aria-label="UCPS Technologies">
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="#030806" stroke="#00ff66" stroke-width="3"/>
+  <path d="M13 21 L24 32 L13 43" fill="none" stroke="#00ff66" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#00ff66">
+    <rect x="29" y="27" width="4.5" height="10" rx="2.25"/>
+    <rect x="36.5" y="19" width="4.5" height="26" rx="2.25"/>
+    <rect x="44" y="23" width="4.5" height="18" rx="2.25"/>
+    <rect x="51.5" y="29" width="4.5" height="6" rx="2.25"/>
+  </g>
+  <text x="80" y="38" font-family="'Share Tech Mono', ui-monospace, monospace" font-size="34" fill="#00ff66" letter-spacing="3">UCPS</text>
+  <text x="81" y="57" font-family="'Share Tech Mono', ui-monospace, monospace" font-size="13.5" fill="#86b89a" letter-spacing="5.2">TECHNOLOGIES</text>
+</svg>
